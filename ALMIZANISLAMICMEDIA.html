@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALMIZANISLAMICMEDIA — Balance, Wisdom &amp; Guidance</title>
+  <meta
+    name="description"
+    content="Official website for ALMIZANISLAMICMEDIA featuring YouTube broadcasts (@al-mizandaawatv), TikTok short-form reminders (@almizan.islamic.media), and Sadaqah support via +256756532465."
+  />
+  <meta property="og:title" content="ALMIZANISLAMICMEDIA" />
+  <meta
+    property="og:description"
+    content="ALMIZANISLAMICMEDIA brings together lectures, reminders, Qur'an reflections, and community outreach on YouTube and TikTok."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Inter & Amiri for readable body text and serene Islamic display accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#fdfbf7',
+            sageMist: '#f4f7f5',
+            surfaceCard: '#ffffff',
+            emeraldRich: '#064e3b',
+            emeraldTone: '#047857',
+            goldRich: '#b45309',
+            goldWarm: '#d97706',
+            slateInk: '#0f172a',
+            slateSubtle: '#334155'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Amiri', 'Georgia', 'serif']
+          },
+          boxShadow: {
+            cardSoft: '0 10px 28px -10px rgba(6, 78, 59, 0.12)',
+            goldSoft: '0 8px 22px -6px rgba(180, 83, 9, 0.24)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Serene warm alabaster and subtle geometric lattice pattern */
+    .mizan-surface {
+      background-color: #fdfbf7;
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(4, 120, 87, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 18%, rgba(180, 83, 9, 0.06) 0%, transparent 45%),
+        linear-gradient(135deg, rgba(6, 78, 59, 0.025) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(6, 78, 59, 0.025) 25%, transparent 25%),
+        linear-gradient(45deg, rgba(6, 78, 59, 0.025) 25%, transparent 25%),
+        linear-gradient(315deg, rgba(6, 78, 59, 0.025) 25%, #fdfbf7 25%);
+      background-position: 0 0, 0 0, 20px 0, 20px 0, 0 0, 0 0;
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px, 40px 40px, 40px 40px;
+    }
+
+    .gold-rule {
+      height: 3px;
+      width: 68px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #b45309, #d97706, #047857);
+    }
+
+    @keyframes modalReveal {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-reveal {
+      animation: modalReveal 0.2s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="mizan-surface text-slateInk font-sans antialiased selection:bg-goldWarm/25 selection:text-emeraldRich">
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-surfaceCard/95 backdrop-blur-md border-b border-emeraldRich/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand Logo + Strict Platform Name -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-goldRich rounded-xl p-1">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-sageMist border border-emeraldRich/20 flex items-center justify-center shadow-cardSoft group-hover:border-goldRich transition-colors overflow-hidden p-1 shrink-0">
+            <img
+              src="1000176024.webp"
+              alt="ALMIZANISLAMICMEDIA logo"
+              class="w-full h-full object-contain rounded-xl"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <!-- Geometric A + M Monogram Fallback -->
+            <svg class="hidden w-full h-full" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ALMIZANISLAMICMEDIA monogram">
+              <path d="M40 10L63 66H52.5L40 34.5L27.5 66H17L40 10Z" fill="#b45309" />
+              <path d="M28.5 47.5H51.5" stroke="#b45309" stroke-width="5" stroke-linecap="square" />
+              <path d="M13 66L22.5 22H31.5L40 44.5L48.5 22H57.5L67 66H57.5L51.5 37L40 61L28.5 37L22.5 66H13Z" fill="#064e3b" />
+            </svg>
+          </div>
+          <span class="text-sm sm:text-base lg:text-lg font-extrabold tracking-tight text-emeraldRich">
+            ALMIZANISLAMICMEDIA
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slateSubtle" aria-label="Primary Navigation">
+          <a href="#channels" class="hover:text-emeraldRich transition-colors py-2">Channels</a>
+          <a href="#broadcasts" class="hover:text-emeraldRich transition-colors py-2">Broadcasts</a>
+          <a href="#shorts" class="hover:text-emeraldRich transition-colors py-2">TikTok Clips</a>
+          <a href="#about" class="hover:text-emeraldRich transition-colors py-2">About</a>
+          <a href="#donate" class="hover:text-emeraldRich transition-colors py-2">Donate</a>
+          <a href="#contact" class="hover:text-emeraldRich transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Desktop Action -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a
+            href="#donate"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-sm font-semibold shadow-cardSoft transition-colors"
+          >
+            <span>Donate to ALMIZANISLAMICMEDIA</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="lg:hidden p-3 rounded-xl text-emeraldRich hover:bg-sageMist border border-emeraldRich/15 focus:outline-none focus:ring-2 focus:ring-goldRich"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open or close navigation menu"
+        >
+          <svg id="icon-hamburger" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden bg-surfaceCard border-t border-emeraldRich/15 px-4 pt-2 pb-5 space-y-1">
+      <a href="#channels" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">Channels</a>
+      <a href="#broadcasts" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">Broadcasts</a>
+      <a href="#shorts" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">TikTok Clips</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">About</a>
+      <a href="#donate" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">Donate</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slateInk hover:bg-sageMist hover:text-emeraldRich">Contact</a>
+      <div class="pt-2">
+        <a
+          href="#donate"
+          class="mobile-nav-link block text-center w-full px-5 py-3 rounded-xl bg-emeraldRich text-alabaster font-semibold shadow-cardSoft"
+        >
+          Support +256756532465
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <main id="top">
+    <section class="pt-10 pb-16 sm:pt-16 sm:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sageMist border border-emeraldRich/20 text-emeraldRich text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-goldRich"></span>
+              <span>ALMIZANISLAMICMEDIA</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-emeraldRich leading-[1.12]">
+              ALMIZANISLAMICMEDIA
+            </h1>
+
+            <p class="font-serif text-xl sm:text-2xl text-emeraldTone leading-relaxed">
+              “And the heaven He raised and imposed the balance.” <span class="text-sm sm:text-base font-sans text-slateSubtle font-medium">(Surah Ar-Rahman, 55:7)</span>
+            </p>
+
+            <p class="text-base sm:text-lg text-slateSubtle max-w-2xl leading-relaxed">
+              ALMIZANISLAMICMEDIA shares lectures, reminders, Qur'anic reflections, and community guidance through YouTube (@al-mizandaawatv) and short-form clips on TikTok (@almizan.islamic.media).
+            </p>
+
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-2">
+              <a
+                data-youtube-link
+                href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-emeraldRich hover:bg-emeraldTone text-alabaster font-semibold text-sm sm:text-base shadow-cardSoft transition-colors"
+              >
+                <svg class="w-5 h-5 text-goldWarm shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+                <span>YouTube @al-mizandaawatv</span>
+              </a>
+
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-surfaceCard hover:bg-sageMist text-emeraldRich border border-emeraldRich/25 font-semibold text-sm sm:text-base shadow-cardSoft transition-colors"
+              >
+                <svg class="w-5 h-5 text-goldRich shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                </svg>
+                <span>TikTok @almizan.islamic.media</span>
+              </a>
+
+              <a
+                href="#donate"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-goldRich/10 hover:bg-goldRich/20 text-goldRich border border-goldRich/35 font-semibold text-sm sm:text-base transition-colors"
+              >
+                <span>Donate +256756532465</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Featured Broadcast & Brand Card -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="rounded-3xl bg-emeraldRich text-alabaster p-6 sm:p-8 shadow-cardSoft border border-goldWarm/30">
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="px-3 py-1 rounded-full bg-alabaster/15 text-alabaster text-xs font-semibold">
+                  ALMIZANISLAMICMEDIA
+                </span>
+                <span class="text-xs text-alabaster/80 font-medium">@al-mizandaawatv</span>
+              </div>
+
+              <button
+                type="button"
+                onclick="openBroadcastModal('balance-in-daily-life')"
+                class="group w-full aspect-video rounded-2xl bg-emeraldTone/80 border border-alabaster/20 mb-5 flex flex-col items-center justify-center p-5 text-center focus:outline-none focus:ring-2 focus:ring-goldWarm"
+                aria-label="Preview featured broadcast from ALMIZANISLAMICMEDIA"
+              >
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-goldRich text-alabaster flex items-center justify-center shadow-goldSoft group-hover:scale-105 transition-transform">
+                  <svg class="w-7 h-7 fill-current ml-0.5" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+                <span class="mt-3 text-xs sm:text-sm font-semibold text-alabaster">
+                  Preview Broadcast Notes
+                </span>
+                <span class="text-xs text-alabaster/80 mt-0.5">
+                  ALMIZANISLAMICMEDIA
+                </span>
+              </button>
+
+              <h2 class="text-xl sm:text-2xl font-bold leading-snug text-alabaster">
+                Balance &amp; Steadfastness in Everyday Life
+              </h2>
+              <p class="mt-2.5 text-sm text-alabaster/85 leading-relaxed">
+                Reflections on sincere worship, calm speech, and practical faith published by ALMIZANISLAMICMEDIA.
+              </p>
+
+              <div class="mt-6 pt-4 border-t border-alabaster/15 flex items-center justify-between gap-3">
+                <span class="text-xs text-alabaster/80">ALMIZANISLAMICMEDIA</span>
+                <button
+                  type="button"
+                  onclick="openBroadcastModal('balance-in-daily-life')"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-alabaster text-emeraldRich hover:bg-sageMist text-xs sm:text-sm font-bold transition-colors"
+                >
+                  <span>Open Notes</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Logo & Platform Identity Card -->
+            <div class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-4 sm:p-5 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-12 h-12 rounded-xl bg-sageMist border border-emeraldRich/15 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+                  <img
+                    src="1000176024.webp"
+                    alt="ALMIZANISLAMICMEDIA emblem"
+                    class="w-full h-full object-contain"
+                    onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <svg class="hidden w-full h-full" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M40 10L63 66H52.5L40 34.5L27.5 66H17L40 10Z" fill="#b45309" />
+                    <path d="M28.5 47.5H51.5" stroke="#b45309" stroke-width="5" stroke-linecap="square" />
+                    <path d="M13 66L22.5 22H31.5L40 44.5L48.5 22H57.5L67 66H57.5L51.5 37L40 61L28.5 37L22.5 66H13Z" fill="#064e3b" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-sm sm:text-base font-extrabold text-emeraldRich truncate">ALMIZANISLAMICMEDIA</p>
+                  <p class="text-xs text-slateSubtle truncate">YouTube &amp; TikTok Official Hub</p>
+                </div>
+              </div>
+              <a
+                href="#channels"
+                class="text-xs sm:text-sm font-semibold text-goldRich hover:text-emeraldRich shrink-0"
+              >
+                Channels &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONNECTED CHANNELS & SITES HUB ==================== -->
+    <section id="channels" class="py-16 sm:py-24 bg-sageMist/80 border-y border-emeraldRich/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-emeraldRich mt-1">Connected Channels &amp; Sites</h2>
+            <div class="gold-rule mt-3"></div>
+          </div>
+          <p class="text-sm sm:text-base text-slateSubtle max-w-xl">
+            Direct access to ALMIZANISLAMICMEDIA on YouTube, TikTok, and every section of this website.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- YouTube Channel Card -->
+          <article class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-emeraldRich/10 text-emeraldRich text-xs font-bold">YouTube</span>
+                <span class="text-xs font-semibold text-slateSubtle">ALMIZANISLAMICMEDIA</span>
+              </div>
+              <h3 class="text-xl font-bold text-emeraldRich">@al-mizandaawatv</h3>
+              <p class="text-sm text-slateSubtle leading-relaxed">
+                Full broadcasts, lectures, and Qur'an reflections published by ALMIZANISLAMICMEDIA.
+              </p>
+              <p class="text-xs font-mono text-slateSubtle break-all bg-alabaster px-3 py-2 rounded-xl border border-emeraldRich/10">
+                https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-emeraldRich/10 flex items-center justify-between gap-3">
+              <a href="#broadcasts" class="text-xs sm:text-sm font-semibold text-slateSubtle hover:text-emeraldRich">
+                #broadcasts
+              </a>
+              <a
+                data-youtube-link
+                href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-xs sm:text-sm font-semibold transition-colors"
+              >
+                <span>Open @al-mizandaawatv</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TikTok Account Card -->
+          <article class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-goldRich/15 text-goldRich text-xs font-bold">TikTok</span>
+                <span class="text-xs font-semibold text-slateSubtle">ALMIZANISLAMICMEDIA</span>
+              </div>
+              <h3 class="text-xl font-bold text-emeraldRich">@almizan.islamic.media</h3>
+              <p class="text-sm text-slateSubtle leading-relaxed">
+                Short daily reminders and reflections shared by ALMIZANISLAMICMEDIA.
+              </p>
+              <p class="text-xs font-mono text-slateSubtle break-all bg-alabaster px-3 py-2 rounded-xl border border-emeraldRich/10">
+                https://www.tiktok.com/@almizan.islamic.media
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-emeraldRich/10 flex items-center justify-between gap-3">
+              <a href="#shorts" class="text-xs sm:text-sm font-semibold text-slateSubtle hover:text-emeraldRich">
+                #shorts
+              </a>
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-xs sm:text-sm font-semibold transition-colors"
+              >
+                <span>Open @almizan.islamic.media</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Website Sections & Support Card -->
+          <article class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-emeraldRich text-alabaster text-xs font-bold">Sections</span>
+                <span class="text-xs font-semibold text-goldRich">ALMIZANISLAMICMEDIA</span>
+              </div>
+              <h3 class="text-xl font-bold text-emeraldRich">+256756532465</h3>
+              <p class="text-sm text-slateSubtle leading-relaxed">
+                Navigate across all ALMIZANISLAMICMEDIA sections, send support via +256756532465, or suggest a topic.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1 text-xs font-semibold">
+                <a href="#channels" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#channels</a>
+                <a href="#broadcasts" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#broadcasts</a>
+                <a href="#shorts" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#shorts</a>
+                <a href="#about" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#about</a>
+                <a href="#donate" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#donate</a>
+                <a href="#contact" class="px-3 py-1.5 rounded-lg bg-alabaster border border-emeraldRich/15 text-emeraldRich hover:border-goldRich">#contact</a>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-emeraldRich/10 flex items-center justify-between gap-3">
+              <a href="#contact" class="text-xs sm:text-sm font-semibold text-slateSubtle hover:text-emeraldRich">
+                #contact
+              </a>
+              <a
+                href="#donate"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-goldRich hover:bg-goldWarm text-alabaster text-xs sm:text-sm font-bold transition-colors"
+              >
+                <span>Donate</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BROADCASTS SECTION ==================== -->
+    <section id="broadcasts" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-emeraldRich mt-1">Broadcasts &amp; Series</h2>
+            <div class="gold-rule mt-3"></div>
+          </div>
+          <p class="text-sm sm:text-base text-slateSubtle max-w-xl">
+            Browse ALMIZANISLAMICMEDIA broadcasts by category, preview notes in the modal, or open @al-mizandaawatv on YouTube.
+          </p>
+        </div>
+
+        <!-- Required Category Filter Buttons -->
+        <div id="broadcast-filters" class="flex flex-wrap items-center gap-2.5 mb-8" role="group" aria-label="Filter broadcasts by category">
+          <button
+            type="button"
+            data-category="All"
+            class="broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldRich text-alabaster shadow-cardSoft transition-all"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            data-category="Lectures & Reminders"
+            class="broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceCard text-slateInk hover:bg-sageMist border border-emeraldRich/15 transition-all"
+          >
+            Lectures &amp; Reminders
+          </button>
+          <button
+            type="button"
+            data-category="Qur'an & Tafsir"
+            class="broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceCard text-slateInk hover:bg-sageMist border border-emeraldRich/15 transition-all"
+          >
+            Qur'an &amp; Tafsir
+          </button>
+          <button
+            type="button"
+            data-category="Community & Youth"
+            class="broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceCard text-slateInk hover:bg-sageMist border border-emeraldRich/15 transition-all"
+          >
+            Community &amp; Youth
+          </button>
+        </div>
+
+        <!-- Broadcasts Grid -->
+        <div id="broadcasts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TIKTOK SHORT-FORM REMINDERS ==================== -->
+    <section id="shorts" class="py-16 sm:py-24 bg-sageMist/80 border-y border-emeraldRich/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-emeraldRich mt-1">TikTok Short-Form Reminders</h2>
+            <div class="gold-rule mt-3"></div>
+          </div>
+          <a
+            data-tiktok-link
+            href="https://www.tiktok.com/@almizan.islamic.media"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 self-start md:self-auto px-5 py-3 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-sm font-semibold shadow-cardSoft transition-colors"
+          >
+            <span>@almizan.islamic.media</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-emeraldRich/10 text-emeraldRich text-xs font-semibold">ALMIZANISLAMICMEDIA</span>
+                <span class="text-xs font-medium text-slateSubtle">0:45</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-emeraldRich">
+                Starting the Morning With Gratitude
+              </h3>
+              <p class="mt-2 text-sm text-slateSubtle leading-relaxed">
+                A brief daily reminder from ALMIZANISLAMICMEDIA on renewing intention and seeking calm at sunrise.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-emeraldRich/10 flex items-center justify-between text-xs gap-2">
+              <span class="text-goldRich font-semibold truncate">@almizan.islamic.media</span>
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-emeraldRich hover:text-emeraldTone shrink-0"
+              >
+                Watch &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-goldRich/15 text-goldRich text-xs font-semibold">ALMIZANISLAMICMEDIA</span>
+                <span class="text-xs font-medium text-slateSubtle">0:55</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-emeraldRich">
+                Patience &amp; Relief in Difficult Days
+              </h3>
+              <p class="mt-2 text-sm text-slateSubtle leading-relaxed">
+                Short reflection from ALMIZANISLAMICMEDIA on enduring hardship with hope and trust in Allah.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-emeraldRich/10 flex items-center justify-between text-xs gap-2">
+              <span class="text-goldRich font-semibold truncate">@almizan.islamic.media</span>
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-emeraldRich hover:text-emeraldTone shrink-0"
+              >
+                Watch &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-emeraldRich/10 text-emeraldRich text-xs font-semibold">ALMIZANISLAMICMEDIA</span>
+                <span class="text-xs font-medium text-slateSubtle">0:42</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-emeraldRich">
+                Kindness in Words and Conduct
+              </h3>
+              <p class="mt-2 text-sm text-slateSubtle leading-relaxed">
+                A concise reminder from ALMIZANISLAMICMEDIA on speaking gently and preserving brotherhood.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-emeraldRich/10 flex items-center justify-between text-xs gap-2">
+              <span class="text-goldRich font-semibold truncate">@almizan.islamic.media</span>
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-emeraldRich hover:text-emeraldTone shrink-0"
+              >
+                Watch &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-goldRich/15 text-goldRich text-xs font-semibold">ALMIZANISLAMICMEDIA</span>
+                <span class="text-xs font-medium text-slateSubtle">0:50</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-emeraldRich">
+                Closing the Day With Istighfar
+              </h3>
+              <p class="mt-2 text-sm text-slateSubtle leading-relaxed">
+                Evening reflection from ALMIZANISLAMICMEDIA on seeking forgiveness and resting with a clear heart.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-emeraldRich/10 flex items-center justify-between text-xs gap-2">
+              <span class="text-goldRich font-semibold truncate">@almizan.islamic.media</span>
+              <a
+                data-tiktok-link
+                href="https://www.tiktok.com/@almizan.islamic.media"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-emeraldRich hover:text-emeraldTone shrink-0"
+              >
+                Watch &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+            <h2 class="text-2xl sm:text-4xl font-bold text-emeraldRich">
+              About ALMIZANISLAMICMEDIA
+            </h2>
+            <div class="gold-rule"></div>
+            <p class="text-base text-slateSubtle leading-relaxed">
+              ALMIZANISLAMICMEDIA focuses on clear, balanced Islamic reminders rooted in the Qur'an and beneficial counsel. Through longer episodes on YouTube (@al-mizandaawatv) and short daily clips on TikTok (@almizan.islamic.media), ALMIZANISLAMICMEDIA aims to support steady faith, good character, and thoughtful reflection.
+            </p>
+            <p class="text-base text-slateSubtle leading-relaxed">
+              Every message on ALMIZANISLAMICMEDIA is crafted for accessibility and calm reflection across families, youth, and everyday learners.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 sm:p-8 space-y-5">
+              <div class="flex items-center gap-4">
+                <div class="w-16 h-16 rounded-2xl bg-sageMist border border-emeraldRich/15 p-1.5 flex items-center justify-center shrink-0 overflow-hidden">
+                  <img
+                    src="1000176024.webp"
+                    alt="ALMIZANISLAMICMEDIA logo"
+                    class="w-full h-full object-contain"
+                    onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <svg class="hidden w-full h-full" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M40 10L63 66H52.5L40 34.5L27.5 66H17L40 10Z" fill="#b45309" />
+                    <path d="M28.5 47.5H51.5" stroke="#b45309" stroke-width="5" stroke-linecap="square" />
+                    <path d="M13 66L22.5 22H31.5L40 44.5L48.5 22H57.5L67 66H57.5L51.5 37L40 61L28.5 37L22.5 66H13Z" fill="#064e3b" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-extrabold text-emeraldRich">ALMIZANISLAMICMEDIA</h3>
+                  <p class="text-sm text-slateSubtle">Lectures, reminders &amp; reflections</p>
+                </div>
+              </div>
+
+              <div class="space-y-3 pt-2 border-t border-emeraldRich/10 text-sm text-slateSubtle">
+                <p><strong class="text-emeraldRich">YouTube:</strong> @al-mizandaawatv</p>
+                <p><strong class="text-emeraldRich">TikTok:</strong> @almizan.islamic.media</p>
+                <p><strong class="text-emeraldRich">Support Line:</strong> <span class="font-mono">+256756532465</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DONATE SECTION ==================== -->
+    <section id="donate" class="py-16 sm:py-24 bg-sageMist/80 border-y border-emeraldRich/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+          <h2 class="text-2xl sm:text-4xl font-bold text-emeraldRich">Donate to ALMIZANISLAMICMEDIA</h2>
+          <div class="gold-rule mx-auto"></div>
+          <p class="text-sm sm:text-base text-slateSubtle pt-1">
+            Support ALMIZANISLAMICMEDIA media production and outreach using +256756532465.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Number Copy & Instructions -->
+          <div class="lg:col-span-6 rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 sm:p-8 space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-emeraldRich">ALMIZANISLAMICMEDIA</span>
+              <span class="px-2.5 py-1 rounded-full bg-goldRich/15 text-goldRich text-xs font-semibold">Mobile Money</span>
+            </div>
+
+            <div class="rounded-2xl bg-alabaster border border-emeraldRich/15 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="block text-xs text-slateSubtle font-medium">Official Support Number</span>
+                <span id="support-number-display" class="block text-xl sm:text-2xl font-extrabold text-emeraldRich font-mono mt-0.5">
+                  +256756532465
+                </span>
+              </div>
+
+              <button
+                type="button"
+                id="copy-number-btn"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-xs sm:text-sm font-semibold shadow-cardSoft transition-colors shrink-0"
+              >
+                <svg class="w-4 h-4 text-goldWarm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span id="copy-number-label">Copy +256756532465</span>
+              </button>
+            </div>
+
+            <div id="copy-feedback" class="hidden rounded-xl px-4 py-2.5 text-xs sm:text-sm font-medium bg-emeraldRich/10 text-emeraldRich" role="status"></div>
+
+            <div class="space-y-2.5 pt-2 border-t border-emeraldRich/10 text-sm text-slateSubtle">
+              <h3 class="text-sm font-bold text-emeraldRich">Transfer Steps</h3>
+              <ol class="space-y-2 list-decimal list-inside">
+                <li>Copy <strong class="font-mono text-emeraldRich">+256756532465</strong> using the button above.</li>
+                <li>Open your Mobile Money menu and select Send Money.</li>
+                <li>Enter <strong class="font-mono text-emeraldRich">+256756532465</strong>, choose your UGX amount, and include your reference code if needed.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- UGX Amount Presets & Reference Helper -->
+          <div class="lg:col-span-6">
+            <form id="reference-helper-form" class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 sm:p-8 space-y-5" novalidate>
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-emeraldRich">UGX Amount &amp; Reference Helper</h3>
+                <p class="text-xs sm:text-sm text-slateSubtle mt-1">
+                  Select a suggested UGX amount or enter your own to prepare a transfer reference for +256756532465.
+                </p>
+              </div>
+
+              <div>
+                <span class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-2">Suggested UGX Amounts</span>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <button
+                    type="button"
+                    data-ugx="UGX 10,000"
+                    class="ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldRich text-alabaster shadow-cardSoft transition-all"
+                  >
+                    UGX 10,000
+                  </button>
+                  <button
+                    type="button"
+                    data-ugx="UGX 25,000"
+                    class="ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-alabaster text-slateInk hover:border-goldRich border border-emeraldRich/15 transition-all"
+                  >
+                    UGX 25,000
+                  </button>
+                  <button
+                    type="button"
+                    data-ugx="UGX 50,000"
+                    class="ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-alabaster text-slateInk hover:border-goldRich border border-emeraldRich/15 transition-all"
+                  >
+                    UGX 50,000
+                  </button>
+                  <button
+                    type="button"
+                    data-ugx="custom"
+                    class="ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-alabaster text-slateInk hover:border-goldRich border border-emeraldRich/15 transition-all"
+                  >
+                    Custom
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label for="ugx-amount-field" class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-1.5">
+                  Contribution Amount
+                </label>
+                <input
+                  id="ugx-amount-field"
+                  type="text"
+                  value="UGX 10,000"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-emeraldRich/20 text-sm font-semibold text-slateInk focus:outline-none focus:ring-2 focus:ring-goldRich"
+                />
+              </div>
+
+              <div>
+                <label for="donor-note-field" class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-1.5">
+                  Supporter Name or Note (Optional)
+                </label>
+                <input
+                  id="donor-note-field"
+                  type="text"
+                  placeholder="Optional name or note"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-emeraldRich/20 text-sm text-slateInk focus:outline-none focus:ring-2 focus:ring-goldRich"
+                />
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-3 px-5 rounded-xl bg-goldRich hover:bg-goldWarm text-alabaster text-sm font-bold shadow-goldSoft transition-colors"
+              >
+                Create Transfer Reference
+              </button>
+
+              <div id="reference-result" class="hidden rounded-2xl bg-alabaster border border-emeraldRich/15 p-4 space-y-1.5 text-xs sm:text-sm text-slateInk" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & TOPIC SUGGESTION SECTION ==================== -->
+    <section id="contact" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 sm:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 space-y-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-goldRich">ALMIZANISLAMICMEDIA</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-emeraldRich">
+                Contact ALMIZANISLAMICMEDIA
+              </h2>
+              <p class="text-sm text-slateSubtle leading-relaxed">
+                Connect with ALMIZANISLAMICMEDIA on YouTube or TikTok, or submit a topic idea for upcoming broadcasts and reminders.
+              </p>
+
+              <div class="space-y-3 pt-2">
+                <a
+                  data-youtube-link
+                  href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-2xl bg-alabaster hover:bg-sageMist border border-emeraldRich/15 transition-colors"
+                >
+                  <div>
+                    <div class="text-sm font-bold text-emeraldRich">YouTube</div>
+                    <div class="text-xs text-slateSubtle">@al-mizandaawatv</div>
+                  </div>
+                  <span class="text-emeraldRich font-bold text-sm">&nearr;</span>
+                </a>
+
+                <a
+                  data-tiktok-link
+                  href="https://www.tiktok.com/@almizan.islamic.media"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-2xl bg-alabaster hover:bg-sageMist border border-emeraldRich/15 transition-colors"
+                >
+                  <div>
+                    <div class="text-sm font-bold text-emeraldRich">TikTok</div>
+                    <div class="text-xs text-slateSubtle">@almizan.islamic.media</div>
+                  </div>
+                  <span class="text-emeraldRich font-bold text-sm">&nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <form id="topic-form" class="space-y-4 bg-alabaster p-5 sm:p-6 rounded-2xl border border-emeraldRich/15" novalidate>
+                <h3 class="text-lg font-bold text-emeraldRich">Suggest a Topic</h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="topic-name" class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-1.5">
+                      Your Name
+                    </label>
+                    <input
+                      id="topic-name"
+                      type="text"
+                      placeholder="Your name"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-surfaceCard border border-emeraldRich/20 text-sm text-slateInk focus:outline-none focus:ring-2 focus:ring-goldRich"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label for="topic-category" class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-1.5">
+                      Topic Category
+                    </label>
+                    <select
+                      id="topic-category"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-surfaceCard border border-emeraldRich/20 text-sm text-slateInk focus:outline-none focus:ring-2 focus:ring-goldRich"
+                    >
+                      <option value="Lectures & Reminders">Lectures &amp; Reminders</option>
+                      <option value="Qur'an & Tafsir">Qur'an &amp; Tafsir</option>
+                      <option value="Community & Youth">Community &amp; Youth</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="topic-idea" class="block text-xs font-semibold uppercase tracking-wider text-slateSubtle mb-1.5">
+                    Topic Suggestion or Message
+                  </label>
+                  <textarea
+                    id="topic-idea"
+                    rows="4"
+                    placeholder="Share a topic suggestion for ALMIZANISLAMICMEDIA..."
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-surfaceCard border border-emeraldRich/20 text-sm text-slateInk focus:outline-none focus:ring-2 focus:ring-goldRich"
+                    required
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto px-6 py-3 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-sm font-semibold shadow-cardSoft transition-colors"
+                >
+                  Send Topic Suggestion
+                </button>
+
+                <div id="topic-feedback" class="hidden rounded-xl p-3.5 text-sm font-medium" role="status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-emeraldRich text-alabaster pt-12 pb-10 border-t border-goldWarm/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-alabaster/15">
+        <div class="md:col-span-6 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-alabaster p-1 flex items-center justify-center shrink-0 overflow-hidden">
+              <img
+                src="1000176024.webp"
+                alt="ALMIZANISLAMICMEDIA logo"
+                class="w-full h-full object-contain rounded-lg"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <svg class="hidden w-full h-full" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M40 10L63 66H52.5L40 34.5L27.5 66H17L40 10Z" fill="#b45309" />
+                <path d="M28.5 47.5H51.5" stroke="#b45309" stroke-width="5" stroke-linecap="square" />
+                <path d="M13 66L22.5 22H31.5L40 44.5L48.5 22H57.5L67 66H57.5L51.5 37L40 61L28.5 37L22.5 66H13Z" fill="#064e3b" />
+              </svg>
+            </div>
+            <span class="font-extrabold text-base sm:text-lg tracking-tight text-alabaster">
+              ALMIZANISLAMICMEDIA
+            </span>
+          </div>
+          <p class="text-sm text-alabaster/80 max-w-md leading-relaxed">
+            ALMIZANISLAMICMEDIA broadcasts lectures, reminders, and reflections on YouTube (@al-mizandaawatv) and TikTok (@almizan.islamic.media).
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-goldWarm">ALMIZANISLAMICMEDIA</p>
+          <ul class="space-y-1.5 text-alabaster/85">
+            <li><a href="#channels" class="hover:text-goldWarm transition-colors">Channels (#channels)</a></li>
+            <li><a href="#broadcasts" class="hover:text-goldWarm transition-colors">Broadcasts (#broadcasts)</a></li>
+            <li><a href="#shorts" class="hover:text-goldWarm transition-colors">TikTok Clips (#shorts)</a></li>
+            <li><a href="#about" class="hover:text-goldWarm transition-colors">About (#about)</a></li>
+            <li><a href="#donate" class="hover:text-goldWarm transition-colors">Donate (#donate)</a></li>
+            <li><a href="#contact" class="hover:text-goldWarm transition-colors">Contact (#contact)</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-goldWarm">Official Links</p>
+          <a
+            data-youtube-link
+            href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-alabaster/10 hover:bg-alabaster/15 text-alabaster transition-colors"
+          >
+            <span>YouTube</span>
+            <span class="text-xs text-goldWarm">@al-mizandaawatv</span>
+          </a>
+          <a
+            data-tiktok-link
+            href="https://www.tiktok.com/@almizan.islamic.media"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-alabaster/10 hover:bg-alabaster/15 text-alabaster transition-colors"
+          >
+            <span>TikTok</span>
+            <span class="text-xs text-goldWarm">@almizan.islamic.media</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Link Strip -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-alabaster/85 pb-4 border-b border-alabaster/15">
+        <span class="font-bold uppercase tracking-wider text-goldWarm">ALMIZANISLAMICMEDIA Links:</span>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <a data-youtube-link href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt" target="_blank" rel="noopener noreferrer" class="hover:text-goldWarm underline underline-offset-4">
+            YouTube (@al-mizandaawatv)
+          </a>
+          <a data-tiktok-link href="https://www.tiktok.com/@almizan.islamic.media" target="_blank" rel="noopener noreferrer" class="hover:text-goldWarm underline underline-offset-4">
+            TikTok (@almizan.islamic.media)
+          </a>
+          <a href="#channels" class="hover:text-goldWarm underline underline-offset-4">#channels</a>
+          <a href="#broadcasts" class="hover:text-goldWarm underline underline-offset-4">#broadcasts</a>
+          <a href="#shorts" class="hover:text-goldWarm underline underline-offset-4">#shorts</a>
+          <a href="#about" class="hover:text-goldWarm underline underline-offset-4">#about</a>
+          <a href="#donate" class="hover:text-goldWarm underline underline-offset-4">#donate</a>
+          <a href="#contact" class="hover:text-goldWarm underline underline-offset-4">#contact</a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-alabaster/75">
+        <p>&copy; <span id="copyright-year"></span> ALMIZANISLAMICMEDIA</p>
+        <p>ALMIZANISLAMICMEDIA &bull; +256756532465</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BROADCAST PREVIEW MODAL ==================== -->
+  <div
+    id="broadcast-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slateInk/70 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-broadcast-title"
+  >
+    <div class="modal-reveal w-full max-w-xl rounded-3xl bg-surfaceCard text-slateInk border border-emeraldRich/20 shadow-cardSoft overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 bg-emeraldRich text-alabaster">
+        <span id="modal-broadcast-category" class="text-xs font-bold uppercase tracking-widest text-goldWarm">
+          ALMIZANISLAMICMEDIA
+        </span>
+        <button
+          id="close-broadcast-modal"
+          type="button"
+          class="p-2 rounded-xl text-alabaster/80 hover:text-alabaster hover:bg-alabaster/10 focus:outline-none"
+          aria-label="Close modal"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-7 space-y-4">
+        <div class="flex items-center gap-2 text-xs text-slateSubtle font-medium">
+          <span id="modal-broadcast-duration" class="px-2.5 py-1 rounded-md bg-sageMist border border-emeraldRich/15">20 min</span>
+          <span>&bull;</span>
+          <span>ALMIZANISLAMICMEDIA</span>
+        </div>
+
+        <h3 id="modal-broadcast-title" class="text-xl sm:text-2xl font-bold text-emeraldRich leading-snug"></h3>
+        <p id="modal-broadcast-summary" class="text-sm sm:text-base text-slateSubtle leading-relaxed"></p>
+
+        <div class="rounded-2xl bg-sageMist p-4 border border-emeraldRich/15">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-emeraldRich mb-2">Broadcast Notes</h4>
+          <ul id="modal-broadcast-notes" class="space-y-1.5 text-sm text-slateInk list-disc list-inside"></ul>
+        </div>
+
+        <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-3">
+          <button
+            type="button"
+            id="modal-dismiss-btn"
+            class="px-5 py-2.5 rounded-xl border border-emeraldRich/20 text-sm font-semibold text-slateInk hover:bg-sageMist transition-colors"
+          >
+            Close
+          </button>
+          <a
+            data-youtube-link
+            href="https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emeraldRich hover:bg-emeraldTone text-alabaster text-sm font-semibold transition-colors"
+          >
+            <span>@al-mizandaawatv</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+          <a
+            data-tiktok-link
+            href="https://www.tiktok.com/@almizan.islamic.media"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-goldRich/15 hover:bg-goldRich/25 text-goldRich text-sm font-semibold transition-colors"
+          >
+            <span>@almizan.islamic.media</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const YOUTUBE_URL = 'https://youtube.com/@al-mizandaawatv?si=PktrmibDu-Ef2rHt';
+      const TIKTOK_URL = 'https://www.tiktok.com/@almizan.islamic.media';
+      const SUPPORT_NUMBER = '+256756532465';
+
+      // Enforce verified links across all channel anchors
+      document.querySelectorAll('[data-youtube-link]').forEach((el) => {
+        el.setAttribute('href', YOUTUBE_URL);
+      });
+      document.querySelectorAll('[data-tiktok-link]').forEach((el) => {
+        el.setAttribute('href', TIKTOK_URL);
+      });
+
+      // Copyright year
+      const yearSpan = document.getElementById('copyright-year');
+      if (yearSpan) {
+        yearSpan.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile drawer
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const hamburgerIcon = document.getElementById('icon-hamburger');
+      const closeIcon = document.getElementById('icon-close');
+
+      function setDrawerState(open) {
+        if (!mobileDrawer || !menuToggle) return;
+        mobileDrawer.classList.toggle('hidden', !open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        hamburgerIcon?.classList.toggle('hidden', open);
+        closeIcon?.classList.toggle('hidden', !open);
+      }
+
+      menuToggle?.addEventListener('click', () => {
+        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        setDrawerState(!isOpen);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setDrawerState(false));
+      });
+
+      // Broadcasts data matching required categories
+      const BROADCASTS = [
+        {
+          id: 'balance-in-daily-life',
+          title: 'Balance & Steadfastness in Everyday Life',
+          category: 'Lectures & Reminders',
+          duration: '20 min',
+          summary: 'A reminder from ALMIZANISLAMICMEDIA on keeping faith balanced, sincere, and steady amid daily responsibilities.',
+          notes: [
+            'Guarding core obligations without losing calm focus',
+            'Practicing sincerity in quiet daily actions',
+            'Returning to remembrance when overwhelmed'
+          ]
+        },
+        {
+          id: 'quran-reflection-guidance',
+          title: 'Reflecting on Qur\'anic Guidance for the Heart',
+          category: 'Qur\'an & Tafsir',
+          duration: '24 min',
+          summary: 'Thoughtful Qur\'an reflection from ALMIZANISLAMICMEDIA focused on clarity, humility, and practical application.',
+          notes: [
+            'Slowing down to reflect on meaning and context',
+            'Connecting verses with everyday choices',
+            'Sustaining a regular relationship with the Qur\'an'
+          ]
+        },
+        {
+          id: 'youth-and-family-wisdom',
+          title: 'Supporting Youth & Families With Wisdom',
+          category: 'Community & Youth',
+          duration: '18 min',
+          summary: 'Guidance from ALMIZANISLAMICMEDIA on strong family bonds, good manners, and encouraging youth.',
+          notes: [
+            'Listening attentively and speaking with respect',
+            'Building healthy routines within the household',
+            'Encouraging character and positive community ties'
+          ]
+        },
+        {
+          id: 'guarding-speech-and-temper',
+          title: 'Guarding Speech & Cultivating Patience',
+          category: 'Lectures & Reminders',
+          duration: '16 min',
+          summary: 'Practical reminder from ALMIZANISLAMICMEDIA on measured words, forbearance, and peaceful conduct.',
+          notes: [
+            'Pausing before responding in tense moments',
+            'Choosing truthful, constructive words',
+            'Seeking calm through patience and dua'
+          ]
+        },
+        {
+          id: 'light-of-surah-verses',
+          title: 'Key Lessons From Qur\'anic Remembrances',
+          category: 'Qur\'an & Tafsir',
+          duration: '22 min',
+          summary: 'An accessible session by ALMIZANISLAMICMEDIA exploring key themes and everyday lessons from the Qur\'an.',
+          notes: [
+            'Identifying central themes in each passage',
+            'Applying timeless lessons to modern life',
+            'Sharing beneficial reminders with others'
+          ]
+        },
+        {
+          id: 'serving-the-community',
+          title: 'Unity, Service & Upright Conduct',
+          category: 'Community & Youth',
+          duration: '19 min',
+          summary: 'ALMIZANISLAMICMEDIA reflection on mutual care, honesty, and contributing positively to the community.',
+          notes: [
+            'Upholding trust and fairness in daily dealings',
+            'Supporting neighbors and families with care',
+            'Modeling good character across every setting'
+          ]
+        }
+      ];
+
+      const broadcastsGrid = document.getElementById('broadcasts-grid');
+      const filterBtns = document.querySelectorAll('.broadcast-filter-btn');
+      let selectedCategory = 'All';
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function renderBroadcasts(category) {
+        if (!broadcastsGrid) return;
+        const list = category === 'All'
+          ? BROADCASTS
+          : BROADCASTS.filter((item) => item.category === category);
+
+        broadcastsGrid.innerHTML = list
+          .map(
+            (item) => `
+          <article class="rounded-2xl bg-surfaceCard border border-emeraldRich/15 shadow-cardSoft p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full bg-sageMist text-emeraldRich border border-emeraldRich/15 text-xs font-semibold">
+                  ${escapeHtml(item.category)}
+                </span>
+                <span class="text-xs font-medium text-slateSubtle">${escapeHtml(item.duration)}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-emeraldRich leading-snug">
+                ${escapeHtml(item.title)}
+              </h3>
+              <p class="mt-2.5 text-sm text-slateSubtle leading-relaxed">
+                ${escapeHtml(item.summary)}
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-emeraldRich/10 flex items-center justify-between gap-3">
+              <button
+                type="button"
+                onclick="openBroadcastModal('${escapeHtml(item.id)}')"
+                class="text-xs sm:text-sm font-bold text-emeraldRich hover:text-emeraldTone transition-colors"
+              >
+                Preview Notes
+              </button>
+              <a
+                href="${YOUTUBE_URL}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs sm:text-sm font-semibold text-goldRich hover:text-emeraldRich transition-colors"
+              >
+                @al-mizandaawatv &nearr;
+              </a>
+            </div>
+          </article>
+        `
+          )
+          .join('');
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedCategory = btn.getAttribute('data-category') || 'All';
+          filterBtns.forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldRich text-alabaster shadow-cardSoft transition-all'
+              : 'broadcast-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceCard text-slateInk hover:bg-sageMist border border-emeraldRich/15 transition-all';
+          });
+          renderBroadcasts(selectedCategory);
+        });
+      });
+
+      renderBroadcasts(selectedCategory);
+
+      // Broadcast Preview Modal
+      const modalEl = document.getElementById('broadcast-modal');
+      const closeModalBtn = document.getElementById('close-broadcast-modal');
+      const dismissModalBtn = document.getElementById('modal-dismiss-btn');
+      const modalCat = document.getElementById('modal-broadcast-category');
+      const modalDur = document.getElementById('modal-broadcast-duration');
+      const modalTtl = document.getElementById('modal-broadcast-title');
+      const modalSum = document.getElementById('modal-broadcast-summary');
+      const modalNotes = document.getElementById('modal-broadcast-notes');
+
+      window.openBroadcastModal = function openBroadcastModal(id) {
+        const item = BROADCASTS.find((b) => b.id === id) || BROADCASTS[0];
+        if (!item || !modalEl) return;
+
+        if (modalCat) modalCat.textContent = 'ALMIZANISLAMICMEDIA • ' + item.category;
+        if (modalDur) modalDur.textContent = item.duration;
+        if (modalTtl) modalTtl.textContent = item.title;
+        if (modalSum) modalSum.textContent = item.summary;
+        if (modalNotes) {
+          modalNotes.innerHTML = item.notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('');
+        }
+
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        closeModalBtn?.focus();
+      };
+
+      function closeBroadcastModal() {
+        if (!modalEl) return;
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      closeModalBtn?.addEventListener('click', closeBroadcastModal);
+      dismissModalBtn?.addEventListener('click', closeBroadcastModal);
+      modalEl?.addEventListener('click', (e) => {
+        if (e.target === modalEl) closeBroadcastModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalEl && !modalEl.classList.contains('hidden')) {
+          closeBroadcastModal();
+        }
+      });
+
+      // Donate Copy & Reference Helper (+256756532465)
+      const copyBtn = document.getElementById('copy-number-btn');
+      const copyLabel = document.getElementById('copy-number-label');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      function copyToClipboard(text) {
+        try {
+          const input = document.createElement('input');
+          input.value = text;
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand('copy');
+          document.body.removeChild(input);
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      copyBtn?.addEventListener('click', () => {
+        const ok = copyToClipboard(SUPPORT_NUMBER);
+        if (copyLabel) copyLabel.textContent = ok ? 'Copied +256756532465' : 'Copy +256756532465';
+        if (copyFeedback) {
+          copyFeedback.classList.remove('hidden');
+          copyFeedback.textContent = ok
+            ? `Copied ${SUPPORT_NUMBER} for ALMIZANISLAMICMEDIA.`
+            : `Support number: ${SUPPORT_NUMBER} (ALMIZANISLAMICMEDIA).`;
+        }
+      });
+
+      const ugxButtons = document.querySelectorAll('.ugx-preset-btn');
+      const ugxField = document.getElementById('ugx-amount-field');
+
+      ugxButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-ugx') || 'UGX 10,000';
+          ugxButtons.forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldRich text-alabaster shadow-cardSoft transition-all'
+              : 'ugx-preset-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-alabaster text-slateInk hover:border-goldRich border border-emeraldRich/15 transition-all';
+          });
+
+          if (ugxField) {
+            if (val === 'custom') {
+              ugxField.value = '';
+              ugxField.placeholder = 'Enter UGX amount';
+              ugxField.focus();
+            } else {
+              ugxField.value = val;
+            }
+          }
+        });
+      });
+
+      const refForm = document.getElementById('reference-helper-form');
+      const refResult = document.getElementById('reference-result');
+
+      refForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!refResult) return;
+
+        const amt = ugxField ? ugxField.value.trim() : '';
+        const note = (document.getElementById('donor-note-field')?.value || '').trim();
+
+        if (!amt) {
+          refResult.classList.remove('hidden');
+          refResult.innerHTML = '<p class="text-red-800 font-semibold">Please enter or select a UGX amount.</p>';
+          return;
+        }
+
+        const code = 'ALM-' + Math.floor(1000 + Math.random() * 9000);
+        refResult.classList.remove('hidden');
+        refResult.innerHTML = `
+          <p><strong>Platform:</strong> ALMIZANISLAMICMEDIA</p>
+          <p><strong>Number:</strong> <span class="font-mono font-bold text-emeraldRich">${SUPPORT_NUMBER}</span></p>
+          <p><strong>Amount:</strong> ${escapeHtml(amt)}</p>
+          <p><strong>Reference:</strong> <span class="font-mono font-semibold text-goldRich">${code}</span>${note ? ' &bull; ' + escapeHtml(note) : ''}</p>
+        `;
+      });
+
+      // Topic suggestion form
+      const topicForm = document.getElementById('topic-form');
+      const topicFeedback = document.getElementById('topic-feedback');
+
+      topicForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!topicFeedback) return;
+
+        const nameVal = (document.getElementById('topic-name')?.value || '').trim();
+        const catVal = document.getElementById('topic-category')?.value || 'Lectures & Reminders';
+        const ideaVal = (document.getElementById('topic-idea')?.value || '').trim();
+
+        topicFeedback.classList.remove('hidden', 'bg-red-100', 'text-red-800', 'bg-emeraldRich/10', 'text-emeraldRich');
+
+        if (!nameVal || !ideaVal) {
+          topicFeedback.textContent = 'Please fill in your name and topic suggestion for ALMIZANISLAMICMEDIA.';
+          topicFeedback.classList.add('bg-red-100', 'text-red-800');
+          return;
+        }
+
+        topicFeedback.textContent = `Thank you, ${nameVal}. Your ${catVal} suggestion has been saved for ALMIZANISLAMICMEDIA.`;
+        topicFeedback.classList.add('bg-emeraldRich/10', 'text-emeraldRich');
+        topicForm.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
